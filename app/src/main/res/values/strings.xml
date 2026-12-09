@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">NoReels</string>
+
+    <string name="accessibility_service_description">NoReels only watches YouTube, only closes or skips Shorts, and does not read, store, or send anything.</string>
+
+    <string name="step_accessibility_title">Enable Accessibility Service</string>
+    <string name="step_accessibility_reason">NoReels needs Accessibility permission limited to YouTube so it can detect when the Shorts player opens and immediately close or skip it. It never reads, stores, or sends your data.</string>
+    <string name="step_accessibility_hint_default">If the toggle is greyed out on Android 13+, open App info, top-right menu, Allow restricted settings, then try again.</string>
+    <string name="step_accessibility_hint_xiaomi">1) Tap the greyed toggle once. 2) Go to App info, top-right menu, Allow restricted settings. 3) Come back and turn on NoReels.</string>
+    <string name="step_accessibility_button">Open Accessibility Settings</string>
+
+    <string name="step_battery_title">Disable Battery Optimization</string>
+    <string name="step_battery_reason">Allowing NoReels to ignore battery optimization helps prevent Android from stopping the service in the background while you use YouTube.</string>
+    <string name="step_battery_button">Allow Unrestricted Battery</string>
+
+    <string name="step_oem_title">Allow Background Activity</string>
+    <string name="step_oem_reason">Your device manufacturer applies extra background restrictions that can stop Accessibility services.</string>
+    <string name="step_oem_instruction_xiaomi">Autostart: ON. Battery saver: No restrictions. Lock NoReels in Recent apps.</string>
+    <string name="step_oem_instruction_oppo_family">Allow Auto-launch and background activity in App info, and lock NoReels in Recent apps.</string>
+    <string name="step_oem_instruction_vivo">Allow Autostart and High background power consumption in App info, and lock NoReels in Recent apps.</string>
+    <string name="step_oem_instruction_samsung">Set Battery to Unrestricted in App info and remove NoReels from Sleeping apps.</string>
+    <string name="step_oem_instruction_huawei">Turn off Manage automatically in App launch (enable Auto-launch and Run in background), and lock NoReels in Recent apps.</string>
+    <string name="step_oem_button">Open App Info</string>
+
+    <string name="action_skip_step">Skip this step</string>
+    <string name="status_active_message">NoReels is active. Shorts will be blocked.</string>
+</resources>

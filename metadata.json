@@ -1,0 +1,6 @@
+{
+  "name": "NoReels",
+  "description": "Offline AccessibilityService utility that closes or skips YouTube Shorts without network access or data storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
