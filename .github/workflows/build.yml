@@ -1,0 +1,39 @@
+name: Build NoReels APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Build debug APK
+        run: ./gradlew assembleDebug
+
+      - name: Show APK info
+        run: |
+          APK=$(find . -name "*-debug.apk" | head -1)
+          echo "APK: $APK"
+          sha256sum "$APK"
+          $ANDROID_HOME/build-tools/$(ls $ANDROID_HOME/build-tools | sort -V | tail -1)/aapt dump permissions "$APK"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NoReels-debug-apk
+          path: "**/build/outputs/apk/debug/*.apk"
+          retention-days: 7
